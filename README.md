@@ -1,61 +1,46 @@
-# Rahma's Web Lab
+مختبر الويب
 
-A learning-in-public website: a roadmap from UI/UX to full-stack, the lessons I have actually
-finished, and the small builds that prove them. Everything here is hand-written HTML, CSS and
-JavaScript. No framework, no template, no build step.
+الموقع ده مكان أتعلّم فيه وأنا بكتب. حطيت فيه خريطة الطريق اللي ماشية عليها من UI/UX لحد ما أوصل Full Stack، والدروس اللي خلّصتها فعلًا، والمشاريع الصغيرة اللي بعملها عشان أتأكد إني اتعلمت الحاجة قبل ما أعدّي.
 
-## Pages
+كتبته HTML و CSS و JavaScript بالإيد، من غير أي framework ومن غير build. عايزة أفهم كل سطر فيه، مش بس أشوفه شغال.
 
-| Page | What it does |
-|---|---|
-| `index.html` | Home: what the lab is, the current stage, and the latest lessons |
-| `roadmap.html` | The five stages, what each one covers, and how far along it is |
-| `steps.html` | Every stage broken into steps, with tick boxes and a progress bar |
-| `lessons.html` | The lesson library, with search and topic filters |
-| `lesson.html` | One lesson: what I learned, where from, what confused me, how I fixed it |
-| `projects.html` | Mini projects: goal, what I built, what I learned, and a link to try it |
-| `about.html` | Who I am, how I work, and honest answers to common questions |
-| `contact.html` | A contact form that validates itself in the browser |
+ليه عملته
+عشان يبقى عندي مكان واحد أرجع له: أشوف وصلت لفين، وأفتكر إيه اللي اتعلمته وإيه اللي لخبطني. وعشان أي حد يشوف شغلي يلاقي الحقيقة زي ما هي، مش بس كلام.
 
-## Features
+الصفحات
+- index.html — الرئيسية: الموقع بيعمل إيه، وأنا فين دلوقتي، وآخر الدروس اللي خلّصتها.
+- roadmap.html — الخمس مراحل: كل مرحلة فيها إيه، ووصلت لفين في كل واحدة.
+- steps.html — كل مرحلة مقسومة خطوات صغيرة، وعلامة صح على اللي خلّصته، وشريط بيوريني التقدّم.
+- lessons.html — مكتبة الدروس: فيها بحث وفلتر بالموضوع عشان أوصل للدرس بسرعة.
+- lesson.html — الدرس نفسه: اتعلمت إيه، منين، إيه اللي لخبطني، وإزاي حلّيته.
+- projects.html — المشاريع الصغيرة: هدفها، اللي عملته، اللي اتعلمته، ولينك تجربتها.
+- about.html — أنا مين، بشتغل إزاي، وأسئلة بتتكرر عليّا بإجابات صريحة.
+- contact.html — فورم بيتحقق من البيانات قبل ما يتبعت.
 
-- **Dark and light mode** that is remembered after a refresh.
-- **Tick boxes with saved progress**: the roadmap and steps pages keep what is finished in `localStorage`.
-- **Search and topic filters** on the lessons and projects pages, rebuilt from data on every keystroke.
-- **Form validation** on the contact page: name, email, topic and message are checked before submit,
-  and the error appears under the field it belongs to.
-- **FAQ accordion** on the about page.
-- **Responsive layout**: three columns on desktop, two on tablet, one on a phone.
+اللي جواه:-
+- وضع ليلي ونهاري، والاختيار بيفضل محفوظ بعد الريفريش.
+- علامات الصح والتقدّم بيتحفظوا في المتصفح، مش في حساب.
+- بحث وفلتر في الدروس والمشاريع.
+- الفورم في صفحة التواصل بيتحقق من الاسم والإيميل والموضوع والرسالة، والخطأ بيظهر تحت الحقل نفسه.
+- أسئلة شائعة بشكل أكورديون في صفحة عنّي.
+- التصميم بيتظبط لوحده: 3 أعمدة على الديسكتوب، 2 على التابلت، 1 على الموبايل.
+- زرار عربي/إنجليزي في كل صفحة، والموقع بيتقلب من اليمين للشمال في العربي.
 
-## Files
+الملفات:-
+- css/style.css — كل التنسيقات.
+- js/app.js — الوضع الليلي والأكورديون.
+- js/lang.js و js/ar.js — الترجمة وزرار اللغة.
+- js/steps.js و js/steps-page.js — المراحل والخطوات.
+- js/roadmap.js — صفحة الخريطة.
+- js/data.js و js/lessons.js و js/lesson.js — الدروس.
+- js/projects.js — المشاريع.
+- js/contact.js — التحقق من الفورم.
+- img/ — الصور.
 
-```
-weblab/
-  index.html  roadmap.html  steps.html  lessons.html  lesson.html
-  projects.html  about.html  contact.html
-  css/style.css
-  js/app.js       theme toggle, FAQ accordion
-  js/steps.js     the five stages and their steps (one source of truth)
-  js/steps-page.js  the steps page
-  js/roadmap.js   the roadmap overview
-  js/data.js      the lessons
-  js/lessons.js   the lesson library
-  js/lesson.js    one lesson page
-  js/projects.js  the mini projects
-  js/contact.js   form validation
-  img/            photos and covers
-```
+إزاي تشوفه:-
+نزّلي الفولدر وافتحي index.html في أي متصفح. مفيش حاجة تتعمل ولا خطوات build.
 
-## Run it
+إزاي تعدّل فيه:-
+أي كلام في أي صفحة بيتعدل من أي محرر، وبعدها ترفعي الملف تاني على GitHub، والموقع بيتحدّث لوحده في دقيقة.
 
-Open `index.html` in a browser. That is it, there is nothing to install and nothing to compile.
-
-## What is honest about it
-
-The contact form validates in the browser and stops there: really sending a message needs a back
-end, which is stage 3 of the roadmap. Progress is saved in the browser's `localStorage`, not in an
-account. Where a piece was built with guidance, the page says so.
-
-## Author
-
-Rahma Ragab, UI/UX designer moving into web development.
+رحمة رجب.
