@@ -25,3 +25,10 @@
     });
   });
 })();
+
+/* Home-screen app: lets the browser install this site as an app with its own icon. */
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
